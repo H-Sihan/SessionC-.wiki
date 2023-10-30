@@ -2,4 +2,8 @@ Welcome to the SessionC- wiki!
 
 
 Test
-(https://github.com/H-Sihan/SessionC-/assets/90384024/a04d1763-c5d0-4717-a82e-ab1c3da43998)
+
+(https://github.com/H-Sihan/SessionC-/assets/90384024/b1a80e0e-27c9-4d56-9e10-840ff50a0d18
+
+![Use case](C:\Users\MSSi\Desktop\BNU\operational-use-cases-7700))
+
